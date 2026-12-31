@@ -23,7 +23,3 @@ How to Run
 2. Run the program:
    
    ./calculator
-
-Author
-
-Mohamed Nihad V
